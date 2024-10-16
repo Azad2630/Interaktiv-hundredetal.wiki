@@ -8,5 +8,17 @@ flowchart TB
     F --> G{Start nyt spil}
     G --YES--> B
     G --NO--> H([Slut])
+
+
+style A fill:#5ce65c,color:black
+style H fill:#5ce65c,color:black
+
+style B fill:#5BBEFA,color:black
+style C fill:#5BBEFA,color:black
+style E fill:#5BBEFA,color:black
+
+style G fill:#ffeb3b,color:black
+style D fill:#add8e6,color:black
+style F fill:#dda0dd,color:black
 ```
 
