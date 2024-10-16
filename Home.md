@@ -1,5 +1,5 @@
 ```mermaid
-flowchart TD
+flowchart LR
     A[Start] --> B[Start spillet]
     B --> C[Skriv et tilfældigt tal]
     C --> D[Skriv dine svar]
