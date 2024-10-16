@@ -6,7 +6,7 @@ flowchart TB
     D --> E[Validere input]
     E --> F[/Vis rigtig og forkert svar til bruger/]
     F --> G{Start nyt spil}
-    G --Yes--> B
-    G --No--> H([Slut])
+    G --YES--> B
+    G --NO--> H([Slut])
 ```
 
