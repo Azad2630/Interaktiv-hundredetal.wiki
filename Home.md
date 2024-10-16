@@ -18,6 +18,8 @@ style C fill:#5BBEFA,color:black
 style E fill:#5BBEFA,color:black
 
 style G fill:#ffeb3b,color:black
+linkStyle 6 stroke:#00ff00,stroke-width:2px
+linkStyle 7 stroke:#ff0000,stroke-width:2px
 
 style D fill:#add8e6,color:black
 style F fill:#dda0dd,color:black
