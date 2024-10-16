@@ -1,5 +1,5 @@
 
-flowchart TD
+    flowchart TD
     Start --> StartSpillet
     StartSpillet --> TilfaeldigtTal
     TilfaeldigtTal --> SkrivSvar
