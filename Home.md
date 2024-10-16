@@ -5,4 +5,8 @@ flowchart TB
     C --> D[/Skriv dine svar/]
     D --> E[Validere input]
     E --> F[/Vis rigtig og forkert svar til bruger/]
-    F --> G([Slut])
+    F --> G("Start nyt spil")
+    G --Yes--> B
+    G --No--> H([Slut])
+```
+
