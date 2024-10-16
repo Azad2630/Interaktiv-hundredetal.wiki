@@ -1,16 +1,8 @@
-
-    flowchart TD
-    Start --> StartSpillet
-    StartSpillet --> TilfaeldigtTal
-    TilfaeldigtTal --> SkrivSvar
-    SkrivSvar --> TjekSvar
-    TjekSvar --> VisRigtige
-    VisRigtige --> Slut
-
-    Start([Start])
-    StartSpillet([Start spillet])
-    TilfaeldigtTal([Skriv et tilfældigt tal])
-    SkrivSvar([Skriv dine svar])
-    TjekSvar([Tjek svar])
-    VisRigtige([Vis antal rigtige])
-    Slut([Slut])
+```mermaid
+flowchart TD
+    A[Start] --> B[Start spillet]
+    B --> C[Skriv et tilfældigt tal]
+    C --> D[Skriv dine svar]
+    D --> E[Tjek svar]
+    E --> F[Vis antal rigtige]
+    F --> G[Slut]
