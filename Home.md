@@ -1,8 +1,8 @@
 ```mermaid
 flowchart TB
     A([Start]) --> B[Start spillet]
-    B --> C[genere et tilfældigt tal]
+    B --> C[Generer tilfældige tal fra 1-100 ]
     C --> D[/Skriv dine svar/]
-    D --> E[Tjek svar]
-    E --> F[Vis antal rigtige]
+    D --> E[Validere input]
+    E --> F[/Vis rigtig og forkert svar til bruger/]
     F --> G([Slut])
